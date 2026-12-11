@@ -80,9 +80,15 @@
     <jakarta.mail-api.version>2.1.5</jakarta.mail-api.version>
     <xmlschema.version>2.3.3</xmlschema.version>
     <asm.version>9.11.1</asm.version>
+    <classgraph.version></classgraph.version>
   </properties>
   <dependencyManagement>
     <dependencies>
+      <dependency>
+        <groupId>io.github.classgraph</groupId>
+        <artifactId>classgraph</artifactId>
+        <version>4.8.201</version>
+      </dependency>
       <dependency>
         <groupId>org.hamcrest</groupId>
         <artifactId>hamcrest</artifactId>
