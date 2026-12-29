@@ -1,4 +1,4 @@
-FROM tomcat:11.0.30-jre25-temurin-noble
+FROM tomcat:11.0.30-jre25-temurin-resolute
 
 ARG TOMCAT_HOME=/usr/local/tomcat
 
